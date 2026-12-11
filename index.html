@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profit Radar — калькулятор рентабельности поездок</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      margin: 0;
+      padding: 20px 16px;
+      line-height: 1.55;
+    }
+    .container { max-width: 640px; margin: 0 auto; }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 22px 20px;
+      margin-bottom: 16px;
+    }
+    h1 { color: #38bdf8; font-size: 26px; margin: 0 0 8px; text-align: center; }
+    .subtitle { color: #94a3b8; font-size: 14.5px; text-align: center; margin: 0 0 18px; }
+    p { font-size: 14.5px; color: #e2e8f0; margin: 0 0 18px; }
+    h2 { font-size: 17px; margin: 0 0 12px; color: #f8fafc; }
+    ul { padding-left: 18px; margin: 0; color: #cbd5e1; font-size: 14px; }
+    li { margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+    .btn-row {
+      display: flex;
+      gap: 10px;
+    }
+    .btn {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 13.5px;
+      color: #fff;
+    }
+    .btn-vk { background: #0077ff; }
+    .btn-tg { background: #229ed9; }
+    .docs-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      padding: 20px;
+    }
+    .docs-card a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-size: 15px;
+    }
+    .copyright {
+      text-align: center;
+      font-size: 13px;
+      color: #64748b;
+      margin-top: 18px;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Profit Radar</h1>
+      <div class="subtitle">Информационно-аналитический калькулятор рентабельности поездок и учёта расходов водителя</div>
+      <p>Приложение помогает водителям и автокурьерам мгновенно оценивать чистую прибыль заказа с учётом дистанции, подачи, комиссии сервиса, амортизации автомобиля, аренды и налога НПД.</p>
+      <div class="btn-row">
+        <a class="btn btn-vk" href="https://vk.com" target="_blank">Группа ВК</a>
+        <a class="btn btn-tg" href="https://t.me" target="_blank">Канал Telegram</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Основные возможности</h2>
+      <ul>
+        <li>Автоматический расчёт чистой ставки ₽/км и общего чистого дохода по поездке</li>
+        <li>Гибкий учёт амортизации личного авто, стоимости аренды и налога самозанятого</li>
+        <li>Наглядный информационный индикатор поверх экрана с цветовой подсветкой выгодных заказов</li>
+      </ul>
+    </div>
+
+    <div class="card docs-card">
+      <a href="oferta.html">Публичная оферта</a>
+      <a href="privacy.html">Политика конфиденциальности</a>
+      <a href="consent.html">Согласие на обработку данных</a>
+    </div>
+
+    <div class="copyright">© 2026 Profit Radar. Все права защищены.</div>
+  </div>
+</body>
+</html>
