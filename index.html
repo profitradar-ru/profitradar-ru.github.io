@@ -31,10 +31,11 @@
     li:last-child { margin-bottom: 0; }
     .btn-row {
       display: flex;
+      flex-wrap: wrap;
       gap: 10px;
     }
     .btn {
-      flex: 1;
+      flex: 1 1 140px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -48,6 +49,7 @@
     }
     .btn-vk { background: #0077ff; }
     .btn-tg { background: #229ed9; }
+    .btn-mail { background: #334155; border: 1px solid #475569; }
     .docs-card {
       display: flex;
       flex-direction: column;
@@ -74,10 +76,11 @@
     <div class="card">
       <h1>Profit Radar</h1>
       <div class="subtitle">Информационно-аналитический калькулятор рентабельности поездок и учёта расходов водителя</div>
-      <p>Приложение помогает водителям и автокурьерам мгновенно оценивать чистую прибыль заказа с учётом дистанции, подачи, комиссии сервиса, амортизации автомобиля, аренды и налога НПД.</p>
+      <p>Приложение помогает водителям такси и автокурьерам мгновенно оценивать чистую прибыль заказа с учётом дистанции, подачи, комиссии сервиса, амортизации автомобиля, аренды и налогов.</p>
       <div class="btn-row">
         <a class="btn btn-vk" href="https://vk.com" target="_blank">Группа ВК</a>
         <a class="btn btn-tg" href="https://t.me" target="_blank">Канал Telegram</a>
+        <a class="btn btn-mail" href="mailto:profitradar.app@mail.ru">Написать на почту</a>
       </div>
     </div>
 
@@ -85,7 +88,8 @@
       <h2>Основные возможности</h2>
       <ul>
         <li>Автоматический расчёт чистой ставки ₽/км и общего чистого дохода по поездке</li>
-        <li>Гибкий учёт амортизации личного авто, стоимости аренды и налога самозанятого</li>
+        <li>Подсказка оптимальной цены, если заказ ниже вашего порога рентабельности</li>
+        <li>Гибкий учёт амортизации личного авто, стоимости аренды и налогов</li>
         <li>Наглядный информационный индикатор поверх экрана с цветовой подсветкой выгодных заказов</li>
       </ul>
     </div>
@@ -93,7 +97,7 @@
     <div class="card docs-card">
       <a href="oferta.html">Публичная оферта</a>
       <a href="privacy.html">Политика конфиденциальности</a>
-      <a href="consent.html">Согласие на обработку данных</a>
+      <a href="consent.html">Согласие на персонализированную рекламу</a>
     </div>
 
     <div class="copyright">© 2026 Profit Radar. Все права защищены.</div>
